@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="controller.LoginController"
+           alignment="CENTER"
+           style="-fx-background-color: linear-gradient(to bottom right, #1e293b, #0f172a);">
+
+    <!-- CARD -->
+    <VBox spacing="15"
+          alignment="CENTER"
+          maxWidth="320"
+          maxHeight="280"
+          style="-fx-background-color: white;
+                 -fx-padding: 25;
+                 -fx-background-radius: 15;
+                 -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0, 0, 5);">
+
+        <Label text="University SIS"
+               style="-fx-font-size: 20px;
+                      -fx-font-weight: bold;"/>
+
+        <Label text="Login to your account"
+               style="-fx-text-fill: gray;"/>
+
+        <TextField fx:id="username"
+                   promptText="Username"
+                   maxWidth="250"
+                   style="-fx-pref-height: 35;"/>
+
+        <PasswordField fx:id="password"
+                       promptText="Password"
+                       maxWidth="250"
+                       style="-fx-pref-height: 35;"/>
+
+        <Button text="Login"
+                onAction="#login"
+                maxWidth="250"
+                style="-fx-background-color: #2563eb;
+                       -fx-text-fill: white;
+                       -fx-font-size: 14px;
+                       -fx-background-radius: 8;"/>
+
+        <Button text="Create Account"
+                onAction="#goRegister"
+                maxWidth="250"
+                style="-fx-background-color: transparent;
+                       -fx-text-fill: #2563eb;
+                       -fx-border-color: #2563eb;
+                       -fx-border-radius: 8;"/>
+
+    </VBox>
+
+</StackPane>

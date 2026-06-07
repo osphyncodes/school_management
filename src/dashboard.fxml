@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.DashboardController"
+            style="-fx-background-color: #f4f6f9;">
+
+    <!-- LEFT SIDEBAR -->
+    <left>
+        <VBox spacing="15"
+              style="-fx-background-color: #1e293b;
+                     -fx-padding: 20;
+                     -fx-pref-width: 200;">
+
+            <Label text="SIS MENU"
+                   style="-fx-text-fill: white;
+                          -fx-font-size: 18px;
+                          -fx-font-weight: bold;"/>
+
+            <Button text="Dashboard"
+                    onAction="#goDashboard"
+                    styleClass="sidebar-button"/>
+
+            <Button text="Courses"
+                    onAction="#openCourses"
+                    styleClass="sidebar-button"/>
+
+            <Button text="Logout"
+                    onAction="#logout"
+                    styleClass="logout-button"/>
+        </VBox>
+    </left>
+
+    <!-- CENTER -->
+    <center>
+        <VBox spacing="20"
+              style="-fx-padding: 25;">
+
+            <!-- HEADER -->
+            <Label text="University Student Dashboard"
+                   style="-fx-font-size: 22px;
+                          -fx-font-weight: bold;"/>
+
+            <!-- CARDS -->
+            <HBox spacing="20">
+
+                <VBox spacing="8"
+                      style="-fx-background-color: white;
+                             -fx-padding: 20;
+                             -fx-background-radius: 10;
+                             -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 4);">
+
+                    <Label text="Courses"/>
+                    <Label text="Register new courses"/>
+                </VBox>
+
+                <VBox spacing="8"
+                      style="-fx-background-color: white;
+                             -fx-padding: 20;
+                             -fx-background-radius: 10;
+                             -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 4);">
+
+                    <Label text="Grades"/>
+                    <Label text="View your marks"/>
+                </VBox>
+
+            </HBox>
+
+            <!-- MY COURSES SECTION -->
+            <Label text="My Registered Courses"
+                   style="-fx-font-size: 18px;
+                          -fx-font-weight: bold;"/>
+
+            <TableView fx:id="tableMyCourses"
+                       prefHeight="300">
+
+                <columns>
+
+                    <TableColumn fx:id="colCode"
+                                 text="Course Code"
+                                 prefWidth="150"/>
+
+                    <TableColumn fx:id="colName"
+                                 text="Course Name"
+                                 prefWidth="300"/>
+
+                    <TableColumn fx:id="colCredits"
+                                 text="Credits"
+                                 prefWidth="100"/>
+
+                </columns>
+
+            </TableView>
+
+        </VBox>
+    </center>
+
+</BorderPane>

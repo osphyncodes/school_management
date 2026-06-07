@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="controller.RegisterController"
+           alignment="CENTER"
+           style="-fx-background-color: linear-gradient(to bottom right, #1e293b, #0f172a);">
+
+    <!-- REGISTER CARD -->
+    <VBox spacing="15"
+          alignment="CENTER"
+          maxWidth="340"
+          maxHeight="280"
+          style="-fx-background-color: white;
+                 -fx-padding: 25;
+                 -fx-background-radius: 15;
+                 -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0, 0, 5);">
+
+        <!-- TITLE -->
+        <Label text="Student Registration"
+               style="-fx-font-size: 20px;
+                      -fx-font-weight: bold;"/>
+
+        <Label text="Create your account"
+               style="-fx-text-fill: gray;"/>
+
+        <!-- INPUTS -->
+        <TextField fx:id="username"
+                   promptText="Username"
+                   maxWidth="260"
+                   style="-fx-pref-height: 35;"/>
+
+        <PasswordField fx:id="password"
+                       promptText="Password"
+                       maxWidth="260"
+                       style="-fx-pref-height: 35;"/>
+
+        <!-- REGISTER BUTTON -->
+        <Button text="Register"
+                onAction="#register"
+                maxWidth="260"
+                style="-fx-background-color: #16a34a;
+                       -fx-text-fill: white;
+                       -fx-font-size: 14px;
+                       -fx-background-radius: 8;"/>
+
+        <!-- BACK BUTTON -->
+        <Button text="Back to Login"
+                onAction="#goLogin"
+                maxWidth="260"
+                style="-fx-background-color: transparent;
+                       -fx-text-fill: #2563eb;
+                       -fx-border-color: #2563eb;
+                       -fx-border-radius: 8;"/>
+
+    </VBox>
+
+</StackPane>
